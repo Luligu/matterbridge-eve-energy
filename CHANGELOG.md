@@ -36,10 +36,10 @@ If you like this project and find it useful, please consider giving it a star on
 ### Changed
 
 - [package]: Upgrade package.
-- [package]: Bump `@types/node` to v.26.6.6.
-- [package]: Bump `oxfmt` to v.0.79.0.
-- [package]: Bump `oxlint` to v.1.94.0.
-- [package]: Bump `oxlint-tsgolint` to v.7.0.2007.
+- [package]: Bump `@types/node` to v.26.6.11.
+- [package]: Bump `oxfmt` to v.0.80.0.
+- [package]: Bump `oxlint` to v.1.95.0.
+- [package]: Bump `oxlint-tsgolint` to v.7.0.2009.
 - [agents]: Update `.agents/rules/plugin-frontend.instructions.md`, `.claude/rules/plugin-frontend/plugin-frontend.instructions.md` and `.github/instructions/plugin-frontend/plugin-frontend.instructions.md` to v.1.0.3.
 - [codex]: Update `.codex/config.toml` to v.1.0.8.
 - [agents]: Update `.github/commit-message-instructions.md` to v.1.0.1.
@@ -53,10 +53,10 @@ If you like this project and find it useful, please consider giving it a star on
 - [scripts]: Update `scripts/prepublish-clean.mjs`.
 - [config]: Update `SHARED-AGENTS.md` to v.1.0.0.
 - [config]: Add `TOOLCHAIN.md` v.1.0.1.
-- [package]: Bump `node-ansi-logger` to v.3.3.2.
-- [package]: Bump `node-persist-manager` to v.2.1.2.
-- [package]: Bump `@vitest/coverage-v8` to v.5.1.0.
-- [package]: Bump `vitest` to v.5.1.0.
+- [package]: Bump `node-ansi-logger` to v.3.3.3.
+- [package]: Bump `node-persist-manager` to v.2.1.3.
+- [package]: Bump `@vitest/coverage-v8` to v.5.1.2.
+- [package]: Bump `vitest` to v.5.1.2.
 - [agents]: Update `.agents/README.md` to v.1.0.6.
 - [agents]: Update `.agents/rules/chip-tests.instructions.md`, `.claude/rules/chip-tests/chip-tests.instructions.md` and `.github/instructions/chip-tests/chip-tests.instructions.md` to v.1.0.1.
 - [agents]: Update `.agents/rules/matterbridge.instructions.md`, `.claude/rules/matterbridge/matterbridge.instructions.md` and `.github/instructions/matterbridge/matterbridge.instructions.md` to v.1.0.4.
@@ -71,10 +71,13 @@ If you like this project and find it useful, please consider giving it a star on
 - [workflows]: Update `.github/workflows/publish.yml` to v.2.0.7.
 - [config]: Update `.gitignore` to v.1.0.5.
 - [config]: Update `.oxfmtrc.json` to v.1.2.0.
-- [config]: Update `.oxlintrc.json` to v.1.2.0.
+- [config]: Update `.oxlintrc.json` to v.1.2.1.
 - [vscode]: Update `.vscode/extensions.json` to v.1.0.6.
 - [styleguide]: Update `STYLEGUIDE.md` to v.1.1.1.
 - [config]: Update `vitest.config.ts` to v.2.0.9.
+- [config]: Remove `.github/agents/matterbridge.agent.md`.
+- [config]: Add `.github/agents/matterbridge-no-delegate.agent.md` v.1.0.0.
+- [config]: Add `.github/agents/matterbridge-orchestrator.agent.md` v.1.0.1.
 
 <a href="https://www.buymeacoffee.com/luligugithub"><img src="https://matterbridge.io/assets/bmc-button.svg" alt="Buy me a coffee" width="80"></a>
 
