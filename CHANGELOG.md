@@ -36,8 +36,8 @@ If you like this project and find it useful, please consider giving it a star on
 ### Changed
 
 - [package]: Bump `@types/node` to v.26.6.12.
-- [package]: Bump `oxfmt` to v.0.82.0.
-- [package]: Bump `oxlint` to v.1.97.0.
+- [package]: Bump `oxfmt` to v.0.83.0.
+- [package]: Bump `oxlint` to v.1.98.0.
 - [agents]: Update `.agents/README.md` to v.1.0.8.
 - [agents]: Update `.agents/rules/chip-tests.instructions.md`, `.claude/rules/chip-tests/chip-tests.instructions.md` and `.github/instructions/chip-tests/chip-tests.instructions.md` to v.1.0.2.
 - [vscode]: Update `.vscode/settings.json` to v.1.0.22.
@@ -48,6 +48,10 @@ If you like this project and find it useful, please consider giving it a star on
 - [agents]: Add `.agents/skills/chip-tool/scripts/preflight.mjs`.
 - [workflows]: Add `.github/workflows/badges.yml`.
 - [scripts]: Add `scripts/badges.mjs` v.1.0.1.
+- [package]: Bump `oxlint-tsgolint` to v.7.1.2000.
+- [package]: Bump `typescript` to v.7.1.2.
+- [codex]: Update `.codex/config.toml` to v.1.0.9.
+- [styleguide]: Update `STYLEGUIDE.md` to v.1.2.0.
 
 <a href="https://www.buymeacoffee.com/luligugithub"><img src="https://matterbridge.io/assets/bmc-button.svg" alt="Buy me a coffee" width="80"></a>
 
